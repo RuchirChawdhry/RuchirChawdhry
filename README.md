@@ -1,4 +1,5 @@
-![Ruchir Chawdhry: Systems, Infrastructure & Automation](assets/github-profile-banner.jpg)
+![Ruchir Chawdhry: Systems, Infrastructure & Automation](assets/github-profile-banner.jpg#gh-light-mode-only)
+![Ruchir Chawdhry: Systems, Infrastructure & Automation](assets/github-profile-banner-dark.jpg#gh-dark-mode-only)
 
 ## Connect With Me
 ⭆ <img src="https://i.stack.imgur.com/gVE0j.png"> [LinkedIn](https://linkedin.com/in/RuchirChawdhry)
